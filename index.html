@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>我的大統一理論｜Tom Campbell《My Big TOE》閱讀摘要與心得</title>
+<meta name="description" content="物理學家 Tom Campbell 八百多頁的意識巨著《My Big TOE》閱讀摘要與心得：自由意志、意識品質、放下恐懼，以及持續演進的愛。">
+<meta property="og:title" content="我的大統一理論｜My Big TOE 閱讀心得">
+<meta property="og:description" content="一本讓腦袋當機好幾次的書：關於人類存在與目的的全景大局觀。">
+<meta property="og:type" content="article">
+<meta name="theme-color" content="#eef0f7">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌌</text></svg>">
+<style>
+  :root {
+    --bg: #eef0f7;
+    --paper: #fcfcfe;
+    --ink: #1f2233;
+    --muted: #5e6380;
+    --line: #d9dcea;
+    --accent: #4a4fa3;
+    --accent-soft: #e3e4f5;
+    --gold: #9a6b14;
+    --gold-soft: #f6eedb;
+    --radius: 18px;
+    --serif: "Noto Serif TC", "Songti TC", "PMingLiU", "MingLiU", serif;
+    --sans: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #13141f;
+      --paper: #1c1e2c;
+      --ink: #eceef8;
+      --muted: #a6aac6;
+      --line: #2e3146;
+      --accent: #a9adf2;
+      --accent-soft: #262948;
+      --gold: #e6c27a;
+      --gold-soft: #322a1a;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: var(--sans); line-height: 1.85; font-size: 17px;
+    padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  }
+  main { max-width: 680px; margin: 0 auto; padding: 0 20px 64px; }
+  .back { display: inline-block; margin: 20px 0 0; font-size: .88rem; color: var(--muted); text-decoration: none; }
+  .back:hover { color: var(--accent); }
+
+  header.hero { padding: 48px 0 32px; text-align: center; }
+  .hero .emoji { font-size: 2.6rem; line-height: 1; }
+  .hero h1 { font-family: var(--serif); font-size: clamp(2.1rem, 8vw, 2.9rem); letter-spacing: .1em; margin: 16px 0 8px; }
+  .hero .sub { margin: 0; color: var(--muted); font-size: .98rem; }
+  .hero .orig { margin: 6px 0 0; color: var(--muted); font-size: .82rem; font-style: italic; }
+  .facts { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; }
+  .facts span { font-size: .82rem; color: var(--accent); background: var(--accent-soft); border-radius: 999px; padding: 3px 12px; }
+  .intro {
+    margin: 28px auto 0; padding: 20px 22px; text-align: left;
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); font-size: 1rem;
+  }
+  .intro p { margin: 0; }
+
+  section { margin-top: 56px; }
+  h2 { font-family: var(--serif); font-size: 1.4rem; margin: 0 0 20px; display: flex; align-items: center; gap: 10px; }
+  h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+
+  .card {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 22px 18px;
+  }
+  .card p { margin: 0 0 12px; } .card p:last-child { margin: 0; }
+  .label { display: block; font-size: .78rem; font-weight: 700; color: var(--accent); letter-spacing: .1em; margin-bottom: 4px; }
+
+  /* 閱讀歷程 */
+  .journey { list-style: none; margin: 0; padding: 0; position: relative; }
+  .journey::before { content: ""; position: absolute; left: 17px; top: 18px; bottom: 30px; width: 2px; background: var(--line); }
+  .journey li { position: relative; padding: 0 0 20px 54px; }
+  .journey li:last-child { padding-bottom: 0; }
+  .journey li::before {
+    content: attr(data-ic); position: absolute; left: 0; top: 0;
+    width: 36px; height: 36px; border-radius: 50%;
+    background: var(--paper); border: 2px solid var(--accent);
+    display: grid; place-items: center; font-size: 1rem;
+  }
+  .journey b { font-family: var(--serif); font-size: 1.05rem; display: block; line-height: 1.5; padding-top: 4px; }
+  .journey span { font-size: .96rem; }
+
+  /* 心得卡 */
+  .theme {
+    background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 24px 24px 20px; margin-bottom: 18px;
+  }
+  .theme .num { font-size: .8rem; font-weight: 700; color: var(--accent); letter-spacing: .1em; }
+  .theme h3 { font-family: var(--serif); font-size: 1.2rem; margin: 4px 0 12px; line-height: 1.5; }
+  .theme p { margin: 0; }
+
+  .bus {
+    margin-top: 8px; padding: 22px 24px; border-radius: var(--radius);
+    background: var(--gold-soft); display: grid; grid-template-columns: 44px 1fr; gap: 14px; align-items: start;
+  }
+  .bus .ic { font-size: 2rem; line-height: 1.2; }
+  .bus p { margin: 0; font-family: var(--serif); font-size: 1.06rem; }
+
+  blockquote {
+    margin: 0; padding: 4px 0 4px 18px; border-left: 3px solid var(--gold);
+    font-family: var(--serif); font-size: 1.12rem; line-height: 1.9;
+  }
+
+  .ending { text-align: center; padding: 36px 24px; background: var(--accent-soft); border-radius: var(--radius); }
+  .ending .q { font-family: var(--serif); font-size: 1.2rem; line-height: 1.8; margin: 0 0 16px; }
+  .ending .thanks { margin: 0 0 20px; color: var(--muted); font-size: .92rem; }
+  .share {
+    font: inherit; font-size: .95rem; cursor: pointer;
+    background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 10px 22px;
+  }
+  @media (prefers-color-scheme: dark) { .share { color: #13141f; } }
+  .share:active { transform: scale(.97); }
+
+  footer { margin-top: 48px; font-size: .82rem; color: var(--muted); line-height: 1.7; }
+  footer p { margin: 0 0 6px; }
+  footer i { font-style: italic; }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="https://ccc99188-oss.github.io/">← 回到作品集</a>
+
+  <header class="hero">
+    <div class="emoji" aria-hidden="true">🌌</div>
+    <h1>我的大統一理論</h1>
+    <p class="sub">Tom Campbell《My Big TOE》閱讀摘要與心得</p>
+    <p class="orig">My Big TOE (Theory of Everything)</p>
+    <div class="facts"><span>超過 800 頁</span><span>2003 年出版</span><span>Amazon 意識類長銷</span></div>
+    <div class="intro">
+      <p>會發現這本書，是因為它長年穩居 Amazon 意識類別書籍銷售排行榜的前幾名。超過 800 頁的巨著，又有這麼多人購買，想必一定有其過人之處吧！於是我利用了美國的冬季假期，慢慢的看完。</p>
+    </div>
+  </header>
+
+  <section>
+    <h2>作者是誰</h2>
+    <div class="card">
+      <span class="label">TOM CAMPBELL・湯姆·坎貝爾</span>
+      <p>一位物理學家，專門從事政府和工業界的技術開發以及複雜系統風險分析工作。此外，他還積極推動「改變意識狀態」的科學、非藥物的研究。</p>
+      <p>經過 30 多年的靈界探索，他於 2003 年出版了《我的大統一理論》（My Big TOE），細緻地引導讀者一步步理解有關「人類的存在與目的」的全景大局觀，並提出了所有必要的突破性概念。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>這趟閱讀，像一次洗頭</h2>
+    <ol class="journey">
+      <li data-ic="💥"><b>被「打」到腦袋當機</b><span>在閱讀的過程中，我幾次被這些信息「打」到腦袋當機，常常需要在中途去睡覺重整。</span></li>
+      <li data-ic="🌧️"><b>信念崩解，陷入低潮</b><span>還一度因為信念崩解而身心崩潰的陷入低潮。</span></li>
+      <li data-ic="🧗"><b>頭都洗了，就把它洗完吧</b><span>拼了老命，終於還是爬過來了……</span></li>
+    </ol>
+  </section>
+
+  <section>
+    <h2>讀後心得</h2>
+
+    <article class="theme">
+      <div class="num">01</div>
+      <h3>此刻的處境，是為成長而設計的</h3>
+      <p>我們當下的處境，正是為了促進自身成長而精心設計的最佳情境。在這些情境中，我們透過「自由意志」的運用，從與他人的互動以及由此引發的選擇中學習與成長。</p>
+    </article>
+
+    <article class="theme">
+      <div class="num">02</div>
+      <h3>每個選擇，都反映內在品質</h3>
+      <p>在這趟旅程中，每一刻的選擇都反映了我們的內在品質。隨著生命中的經歷與證據逐漸浮現，我們需要不斷重新評估過去的選擇，從而進一步提升意識的品質。</p>
+    </article>
+
+    <article class="theme">
+      <div class="num">03</div>
+      <h3>靈魂的成熟並非遙不可及</h3>
+      <p>我們可以依靠直覺的引導，鍛鍊意圖，突破內心信念的限制，並持續擴展自己的覺知。當我們能夠放下恐懼與慾望，消除自我中心的執著，我們便能更深刻地理解自身的本質與存在的目的，並展現無條件的愛。</p>
+    </article>
+
+    <article class="theme">
+      <div class="num">04</div>
+      <h3>每個當下，都能重新選擇</h3>
+      <p>每個當下都是一個嶄新的機會，一次重新選擇的可能。我們可以以更高的意識品質來回應人生中的挑戰與機遇。這條道路並非通向某個固定的終點，而是持續演進的旅程，讓我們得以活出更深層次的愛與喜悅。</p>
+    </article>
+
+    <article class="theme">
+      <div class="num">05</div>
+      <h3>真正的價值，是看見自己的潛能</h3>
+      <p>《我的大統一理論》這本書的真正價值，不在於文字的表達或思想的呈現，而在於它幫助我們看見自己的潛能。這種潛能蘊藏著無法估量的深遠影響，值得我們去探索和實現。</p>
+    </article>
+
+    <div class="bus">
+      <div class="ic" aria-hidden="true">🚌</div>
+      <p>現在導遊已經指出了一些更有趣的景點，只剩下我們自己走下智力旅遊的巴士，親自體驗它們了。</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>書中一段話，共勉之</h2>
+    <blockquote>「在 35 歲以後，成長的速度會開始加速。如果你覺得『已經知曉所有重要的事情』，那就幾乎等於停止成長。」</blockquote>
+  </section>
+
+  <section class="ending">
+    <p class="q">祝福大家<br>提起勇氣，深入內心，<br>並為自己的內心負全責。</p>
+    <p class="thanks">謝謝你讀到這裡。</p>
+    <button class="share" id="share" type="button">分享給朋友</button>
+  </section>
+
+  <footer>
+    <p>原書：Thomas Campbell，<i>My Big TOE</i>（2003）。</p>
+    <p>引文為讀者自譯；摘要與心得為讀者個人整理。</p>
+  </footer>
+</main>
+
+<script>
+  document.getElementById("share").addEventListener("click", async (e) => {
+    const data = { title: document.title, url: location.href };
+    try {
+      if (navigator.share) { await navigator.share(data); return; }
+      await navigator.clipboard.writeText(location.href);
+      e.target.textContent = "已複製連結 ✓";
+      setTimeout(() => (e.target.textContent = "分享給朋友"), 2000);
+    } catch (_) {}
+  });
+</script>
+</body>
+</html>
