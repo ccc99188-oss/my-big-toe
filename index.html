@@ -114,6 +114,7 @@
   .share {
     font: inherit; font-size: .95rem; cursor: pointer;
     background: var(--accent); color: #fff; border: 0; border-radius: 999px; padding: 10px 22px;
+    display: inline-block; text-decoration: none;
   }
   @media (prefers-color-scheme: dark) { .share { color: #13141f; } }
   .share:active { transform: scale(.97); }
@@ -203,7 +204,7 @@
   <section class="ending">
     <p class="q">祝福大家<br>提起勇氣，深入內心，<br>並為自己的內心負全責。</p>
     <p class="thanks">謝謝你讀到這裡。</p>
-    <button class="share" id="share" type="button">分享給朋友</button>
+    <a class="share" href="https://www.amazon.com/s?k=My+Big+TOE+Thomas+Campbell&i=stripbooks" target="_blank" rel="noopener">Amazon 購書連結 ↗</a>
   </section>
 
   <footer>
@@ -212,16 +213,5 @@
   </footer>
 </main>
 
-<script>
-  document.getElementById("share").addEventListener("click", async (e) => {
-    const data = { title: document.title, url: location.href };
-    try {
-      if (navigator.share) { await navigator.share(data); return; }
-      await navigator.clipboard.writeText(location.href);
-      e.target.textContent = "已複製連結 ✓";
-      setTimeout(() => (e.target.textContent = "分享給朋友"), 2000);
-    } catch (_) {}
-  });
-</script>
 </body>
 </html>
